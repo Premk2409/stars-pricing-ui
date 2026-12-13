@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/services/pricingapi.ts","./src/stores/pricingstore.ts","./src/types/pricing.ts","./src/app.vue","./src/components/headernav.vue","./src/components/sourcebadge.vue","./src/components/viewselector.vue","./src/views/colorwaypricingview.vue","./src/views/productpricingview.vue","./src/views/upcpricingview.vue"],"version":"5.6.3"}
