@@ -25,5 +25,13 @@ export const pricingApi = {
     async resolveBatch(tenant, upcList) {
         const res = await client.post(`/tenants/${tenant}/prices/resolve-batch`, { upcList });
         return res.data;
+    },
+    async getIngestionStatus() {
+        const res = await client.get('/admin/ingestion/status');
+        return res.data;
+    },
+    async triggerIngestion(type = 'INCREMENTAL', limit = 500) {
+        const res = await client.post(`/admin/ingestion/trigger?type=${type}&limit=${limit}`);
+        return res.data;
     }
 };
